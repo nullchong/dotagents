@@ -36,9 +36,9 @@ description: 현재 디렉토리에 프로젝트 작업 규칙 CLAUDE.md 생성.
 
 ## 커밋 메시지
 
-- 형식: gitmoji + Conventional Commits
+- 형식: `gitmoji 한글 제목` (예: `💄 스타일 수정`, `✨ 새로운 기능`)
+- Conventional Commits 타입 접두어(`feat:`, `style:` 등) 붙이지 말 것. `💄 style: 스타일 수정` ❌
 - 변경 성격에 맞는 gitmoji 사용
-- 제목은 한글 (예: `✨ 새로운 기능`)
 - PowerShell here-string(`@'...'@`) 사용 금지. 변수에 담아 사용:
 
 ```powershell
