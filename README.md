@@ -24,6 +24,11 @@ commands/   # 슬래시 커맨드 (.md)
 
 | 이름 | 출처 | 설명 |
 |------|------|------|
+| i-have-adhd | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | ADHD 독자용 출력 형식 (다음 행동 먼저, 단계 번호, 곁가지 억제). `/i-have-adhd`로 켬 |
+| ponytail | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 과잉 설계 방지, 가장 단순한 해법 강제 (YAGNI, 표준 라이브러리 우선). `/ponytail`로 수준 조절 |
+| humanize-korean | [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) | AI가 쓴 한글의 AI 티 제거 윤문. `/humanize-scan`으로 진단만 가능 |
+| aside-browser | [Aside](https://aside.com) | 로그인된 내 브라우저를 Aside CLI로 조작 (리서치, 스크린샷, QA) |
+| grill-me | [mattpocock/skills](https://github.com/mattpocock/skills) | 계획이나 설계를 끈질긴 질문으로 다듬는 인터뷰. `/grill-me`로 시작 |
 
 ## 설치 (Claude Code)
 
