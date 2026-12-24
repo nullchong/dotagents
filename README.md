@@ -18,7 +18,9 @@ commands/   # 슬래시 커맨드 (.md)
 
 ## 커맨드
 
-아직 없음.
+| 이름 | 설명 |
+|------|------|
+| [re-claude](commands/re-claude.md) | 현재 세션을 이어서 실행하는 `claude --resume` 명령어 출력 (Windows, macOS, Linux) |
 
 ## 외부 스킬·커맨드
 
